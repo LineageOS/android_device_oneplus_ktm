@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "11f30609_bd826919",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-11-22T22:10:36Z",
+      "side": 1,
+      "message": "This goes with https://review.lineageos.org/c/LineageOS/android_device_oneplus_sm8750-common/+/503263",
+      "revId": "d649ba416562342d424ad3eb15578908af820f2f",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
