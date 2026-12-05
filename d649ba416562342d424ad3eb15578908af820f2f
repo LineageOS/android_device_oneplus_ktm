@@ -41,6 +41,30 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "de0499b2_019ffe4d",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 5
+      },
+      "lineNbr": 1600,
+      "author": {
+        "id": 37713
+      },
+      "writtenOn": "2026-12-05T07:52:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0b4ab901_a4a23f1d",
+      "range": {
+        "startLine": 1598,
+        "startChar": 0,
+        "endLine": 1600,
+        "endChar": 32
+      },
+      "revId": "d649ba416562342d424ad3eb15578908af820f2f",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9bee6972_9a555232",
@@ -64,6 +88,30 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a0bce37f_304e0a43",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 5
+      },
+      "lineNbr": 1605,
+      "author": {
+        "id": 37713
+      },
+      "writtenOn": "2026-12-05T07:52:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9bee6972_9a555232",
+      "range": {
+        "startLine": 1605,
+        "startChar": 0,
+        "endLine": 1605,
+        "endChar": 32
+      },
+      "revId": "d649ba416562342d424ad3eb15578908af820f2f",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ec8fd928_66a464ec",
@@ -77,6 +125,30 @@
       "writtenOn": "2026-12-01T10:27:30Z",
       "side": 1,
       "message": "You can keep only this one.",
+      "range": {
+        "startLine": 1822,
+        "startChar": 0,
+        "endLine": 1822,
+        "endChar": 28
+      },
+      "revId": "d649ba416562342d424ad3eb15578908af820f2f",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1b208f08_a31ef779",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 5
+      },
+      "lineNbr": 1822,
+      "author": {
+        "id": 37713
+      },
+      "writtenOn": "2026-12-05T07:52:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ec8fd928_66a464ec",
       "range": {
         "startLine": 1822,
         "startChar": 0,
